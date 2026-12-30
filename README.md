@@ -4,7 +4,7 @@ Enter a scientific claim. The app retrieves abstracts from SciFact, labels each 
 SUPPORT, CONTRADICT or NEI (not enough information), writes a cited summary and
 checks each sentence against the abstract it cites.
 
-**Live demo:** PASTE_YOUR_SPACE_LINK_HERE
+**Live demo:** https://huggingface.co/spaces/nashdacash/claim-verified-biomedical-rag
 
 ## Pipeline
 1. BM25 + PubMedBERT (FAISS) retrieval, merged with Reciprocal Rank Fusion
